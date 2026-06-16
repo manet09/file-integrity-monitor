@@ -1,0 +1,27 @@
+# FIM Baseline Database
+# Generated : Sat 06/06/2026 13:25:45.64
+# Target    : C:\Users\Manet\Code\target-app
+# Excluded  : node_modules and .next
+# Format    : SHA-256 hash followed by filepath
+# ----------------------------------------------------------------
+f5ee1c4fc5b5cce4b3fcbd527bcec4d9a5616d2431c8ead18b85c260baaedf2e  C:\Users\Manet\Code\target-app\.env.local
+207e265ff4901f9ad9f96d8ce08530e04f9fc600815472a66d0a446096d654cd  C:\Users\Manet\Code\target-app\.gitignore
+e3447d84251880fb34cfae09131cb4c57471529bbfe60976a3245793cf621627  C:\Users\Manet\Code\target-app\AGENTS.md
+336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49  C:\Users\Manet\Code\target-app\CLAUDE.md
+870f1adccecf3051cbcd9fd307cef51d7633cf510979c181a81f4b1797273493  C:\Users\Manet\Code\target-app\eslint.config.mjs
+7b550dda9686c16f36a17bf9051d5dbf31e98555b30d114ac49fc49a1e712651  C:\Users\Manet\Code\target-app\next-env.d.ts
+614bce25b089c3f19b1e17a6346c74b858034040154c6621e7d35303004767cc  C:\Users\Manet\Code\target-app\next.config.ts
+d811c005b2ae48f1fbe5386e7c10d0a514a7d392e4ba2cbba5189b017a41ceb7  C:\Users\Manet\Code\target-app\package-lock.json
+65ceafe05183c6ba10333a2ee90e513dabb86321eea42c7a20017172e7de9095  C:\Users\Manet\Code\target-app\package.json
+dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde  C:\Users\Manet\Code\target-app\postcss.config.mjs
+60b55ff7df79af72590f9524208e46642bc32bdc175cdad41349681c0e2f958f  C:\Users\Manet\Code\target-app\README.md
+be18523b23b78b6e1a876ddd107d330f0168bddf09d751b57e0b5edce69c66f3  C:\Users\Manet\Code\target-app\tsconfig.json
+2b8ad2d33455a8f736fc3a8ebf8f0bdea8848ad4c0db48a2833bd0f9cd775932  C:\Users\Manet\Code\target-app\app\favicon.ico
+769edf77bd0d101a2d26e6c5656defba8cd885ff37d92279fa293a2756fe5651  C:\Users\Manet\Code\target-app\app\globals.css
+b98a24027c5c78385b127baf3c2f4f29b18c2c8c19c0beed8c74bb57bd98e4ef  C:\Users\Manet\Code\target-app\app\layout.tsx
+359fd0c734c7632e73f8299501bda0765a07ab36d0e26e42d92cc93f6ba983c2  C:\Users\Manet\Code\target-app\app\page.tsx
+2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4  C:\Users\Manet\Code\target-app\public\file.svg
+b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf  C:\Users\Manet\Code\target-app\public\globe.svg
+55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc  C:\Users\Manet\Code\target-app\public\next.svg
+f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4  C:\Users\Manet\Code\target-app\public\vercel.svg
+644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1  C:\Users\Manet\Code\target-app\public\window.svg
